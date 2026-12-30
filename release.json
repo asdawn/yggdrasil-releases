@@ -1,50 +1,51 @@
 {
-  "version": "v0.1.0-beta.1-r99",
+  "version": "v0.1.0-beta.2-town",
   "revisions": {
-    "yggdrasil-next": "53a707a7efe941d697184459032924e06c3bb413",
-    "yggdrasil-client-3d": "93f1a857133cb39a44cf703ed6086849760ae94e",
+    "yggdrasil-next": "d92a00eb8d488b6bf1297e873b2ebe0ca88c508d",
+    "yggdrasil-client-3d": "c44e0d704c76fa84b19a7438afd8e9accc20bd1d",
     "yggdrasil-client-cui": "84d80f56137e3d36a7154c16638c1d3cb59c5ac6",
-    "yggdrasil-client-esp": "dc1edb987cec8b2397117d3a6a6e0859ab3216a4",
+    "yggdrasil-client-esp": "49c11c0cd14b0a718dbb16ff1d220f21f296e420",
     "yggdrasil-art": "ce98234e4392a4f23da2b2c20e5dba8776731a95"
   },
-  "docker_image": "yggdrasil-next-server:0.1.0-beta.1",
+  "docker_image": "yggdrasil-next-server:0.1.0-beta.2-town",
   "checks": {
     "pc_windows": [
-      "party",
       "duo",
+      "entrance",
+      "mouse",
+      "party",
+      "vault",
       "world-1",
+      "world-11",
       "world-2",
       "world-3",
       "world-4",
       "world-5",
-      "world-11",
       "world-90",
       "world-duo",
-      "world-runes",
-      "entrance",
-      "mouse",
-      "vault"
+      "world-runes"
     ],
     "esp32": "PlatformIO, merged firmware, simulator, restart",
-    "cui": "Temporary server, reconnect, Linux PTY",
-    "docker": "Docker & OCI archive, WSL Linux binary, TCP, healthz",
-    "lastiara": "R99: rig, six clips, weapon sockets, attack timing, recovery, appearance switching, inventory and reconnect"
+    "cui": "Unchanged verified binaries from Beta 1",
+    "docker": "Docker/OCI layers, Linux amd64 Docker, TCP, healthz, client SHA256SUMS and Range",
+    "lastiara": "R99 costume switch, gear removal, ordinary drops, recovery and reconnect",
+    "town": "Go test suite, three town shops, scroll, hero gear, quick belt, C/V/Z, HUD, reconnect"
   },
   "artifacts": [
     {
       "name": "yggdrasil-server-linux-amd64.docker.tar.gz",
-      "bytes": 5735982,
-      "sha256": "587512cd38e45c924dabd93d24013c75967077abe69ab5bbf03c6c19a2397c39"
+      "bytes": 5738643,
+      "sha256": "1cfe9623577f7d60ee044efbb5ee5239cb082ddad8c2ef8ca9552f7d9b2e71bc"
     },
     {
       "name": "Reliquia-PC-3D-Beta-Windows-x64.zip",
-      "bytes": 317541239,
-      "sha256": "0b9635fdcdb88462f1e69196826e6969c58e8182aa4a01801f6027ef9e395a77"
+      "bytes": 317549482,
+      "sha256": "a66506a6d77f1a479338a8c8581b22eecf6b7031fb881b30730b23949a6267f0"
     },
     {
       "name": "yggdrasil-esp32-xiaomiao.zip",
-      "bytes": 1606110,
-      "sha256": "aeb481796383f12a355a97199e501d56f3a9939400e38873780692fc08beefde"
+      "bytes": 1606231,
+      "sha256": "1fddf60c5698293f9a73269f0eb5570f90d13a4709b3cb2753a53ba5f841310e"
     },
     {
       "name": "yggdrasil-cui-windows-amd64.zip",
