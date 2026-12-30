@@ -1,22 +1,24 @@
 # 遗迹传说 · 测试版下载
 
-[**下载 0.1.0-beta.1**](https://github.com/asdawn/yggdrasil-releases/releases/tag/v0.1.0-beta.1)　·　[SHA-256 校验值](SHA256SUMS)　·　[版本清单](release.json)　·　[源码与联机说明](https://github.com/asdawn/yggdrasil-next/blob/v0.1.0-beta.1/next/doc/Beta_1.md)
+[**下载 0.1.0-beta.1-r99**](https://github.com/asdawn/yggdrasil-releases/releases/tag/v0.1.0-beta.1-r99)　·　[SHA-256 校验值](SHA256SUMS)　·　[版本清单](release.json)　·　[源码与联机说明](https://github.com/asdawn/yggdrasil-next/blob/v0.1.0-beta.1/next/doc/Beta_1.md)
+
+**本次更新**　Windows 3D 版将拉丝媞雅拉的默认外观改为星辉 R99。人物面板可切换礼装和原版，选择“场景使用”在本机生效。英灵固定装备规则不变。服务端、ESP32 和终端版沿用 Beta 1。
 
 **只想在 Windows 上试玩？** 下载 3D 版，完整解压后双击 `Play.exe`。单机模式自带本地服务端。连接已有服务器请打开 `Online.cmd`。
 
 | 下载 | 适用设备 | 源码版本 |
 | --- | --- | --- |
-| [3D 客户端](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/Reliquia-PC-3D-Beta-Windows-x64.zip) | Windows x64，单机和联机 | [d7f2b33](https://github.com/asdawn/yggdrasil-client-3d/commit/d7f2b33499546132db9e253bb140e65a506ea124) |
-| [Docker 服务端](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-server-linux-amd64.docker.tar.gz) | Linux amd64 离线镜像，支持 SQLite 和 PostgreSQL | [53a707a](https://github.com/asdawn/yggdrasil-next/commit/53a707a7efe941d697184459032924e06c3bb413) |
-| [小喵机固件](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-esp32-xiaomiao.zip) | 经典 ESP32，含应用和整机固件 | [dc1edb9](https://github.com/asdawn/yggdrasil-client-esp/commit/dc1edb987cec8b2397117d3a6a6e0859ab3216a4) |
-| [终端版 · Windows](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-cui-windows-amd64.zip) | Windows x64，需要独立服务端 | [84d80f5](https://github.com/asdawn/yggdrasil-client-cui/commit/84d80f56137e3d36a7154c16638c1d3cb59c5ac6) |
-| [终端版 · Linux](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-cui-linux-amd64.zip) | Linux amd64，需要独立服务端 | [84d80f5](https://github.com/asdawn/yggdrasil-client-cui/commit/84d80f56137e3d36a7154c16638c1d3cb59c5ac6) |
+| [3D 客户端](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1-r99/Reliquia-PC-3D-Beta-Windows-x64.zip) | Windows x64，单机和联机 | [93f1a85](https://github.com/asdawn/yggdrasil-client-3d/commit/93f1a857133cb39a44cf703ed6086849760ae94e) |
+| [Docker 服务端](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1-r99/yggdrasil-server-linux-amd64.docker.tar.gz) | Linux amd64 离线镜像，支持 SQLite 和 PostgreSQL | [53a707a](https://github.com/asdawn/yggdrasil-next/commit/53a707a7efe941d697184459032924e06c3bb413) |
+| [小喵机固件](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1-r99/yggdrasil-esp32-xiaomiao.zip) | 经典 ESP32，含应用和整机固件 | [dc1edb9](https://github.com/asdawn/yggdrasil-client-esp/commit/dc1edb987cec8b2397117d3a6a6e0859ab3216a4) |
+| [终端版 · Windows](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1-r99/yggdrasil-cui-windows-amd64.zip) | Windows x64，需要独立服务端 | [84d80f5](https://github.com/asdawn/yggdrasil-client-cui/commit/84d80f56137e3d36a7154c16638c1d3cb59c5ac6) |
+| [终端版 · Linux](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1-r99/yggdrasil-cui-linux-amd64.zip) | Linux amd64，需要独立服务端 | [84d80f5](https://github.com/asdawn/yggdrasil-client-cui/commit/84d80f56137e3d36a7154c16638c1d3cb59c5ac6) |
 
 Android 版目前只有[源码和构建说明](https://github.com/asdawn/yggdrasil-client-android)，本批没有 APK 或 AAB。GitHub 自动生成的 Source code 压缩包只包含本仓库的说明和清单，游戏程序在上表中下载。
 
 ## 客户端下载站
 
-[下载 Linux amd64 镜像](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-downloads-linux-amd64.docker.tar.gz) · [镜像 SHA-256](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-downloads-linux-amd64.docker.tar.gz.sha256) · [构建与测试](download/)
+[下载 Linux amd64 镜像](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1-r99/yggdrasil-downloads-linux-amd64.docker.tar.gz) · [镜像 SHA-256](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1-r99/yggdrasil-downloads-linux-amd64.docker.tar.gz.sha256) · [构建与测试](download/)
 
 镜像内置本批四份客户端，导入后即可离线提供下载。首页和客户端校验清单分别位于 `/` 与 `/SHA256SUMS`，不开放服务端镜像和存档。客户端文件支持单区间断点续传。
 
@@ -25,7 +27,7 @@ sha256sum -c yggdrasil-downloads-linux-amd64.docker.tar.gz.sha256
 docker image load -i yggdrasil-downloads-linux-amd64.docker.tar.gz
 docker run -d --name yggdrasil-downloads --read-only --cap-drop=ALL \
   --security-opt=no-new-privileges --restart unless-stopped \
-  -p 54322:54322 yggdrasil-downloads:0.1.0-beta.1
+  -p 54322:54322 yggdrasil-downloads:0.1.0-beta.1-r99
 ```
 
 打开 `http://服务器地址:54322/`。每个容器的全部下载共享 5 MB/s（5,000,000 字节/秒），最多同时 10 路，每个来源 IP 最多 2 路。超限返回 HTTP 429，可在 3 秒后重试。服务按直接连接的 IP 计数，不信任客户端提交的转发头。反向代理或共享出口下的用户可能共用配额。

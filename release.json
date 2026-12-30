@@ -1,10 +1,11 @@
 {
-  "version": "v0.1.0-beta.1",
+  "version": "v0.1.0-beta.1-r99",
   "revisions": {
     "yggdrasil-next": "53a707a7efe941d697184459032924e06c3bb413",
-    "yggdrasil-client-3d": "d7f2b33499546132db9e253bb140e65a506ea124",
+    "yggdrasil-client-3d": "93f1a857133cb39a44cf703ed6086849760ae94e",
     "yggdrasil-client-cui": "84d80f56137e3d36a7154c16638c1d3cb59c5ac6",
-    "yggdrasil-client-esp": "dc1edb987cec8b2397117d3a6a6e0859ab3216a4"
+    "yggdrasil-client-esp": "dc1edb987cec8b2397117d3a6a6e0859ab3216a4",
+    "yggdrasil-art": "ce98234e4392a4f23da2b2c20e5dba8776731a95"
   },
   "docker_image": "yggdrasil-next-server:0.1.0-beta.1",
   "checks": {
@@ -26,7 +27,8 @@
     ],
     "esp32": "PlatformIO, merged firmware, simulator, restart",
     "cui": "Temporary server, reconnect, Linux PTY",
-    "docker": "Docker & OCI archive, WSL Linux binary, TCP, healthz"
+    "docker": "Docker & OCI archive, WSL Linux binary, TCP, healthz",
+    "lastiara": "R99: rig, six clips, weapon sockets, attack timing, recovery, appearance switching, inventory and reconnect"
   },
   "artifacts": [
     {
@@ -36,8 +38,8 @@
     },
     {
       "name": "Reliquia-PC-3D-Beta-Windows-x64.zip",
-      "bytes": 308496418,
-      "sha256": "7cb2b7c4f82432dacb49b71ee2c83478dd2bfc5e2ecb6eb9aedd5f255e291ba5"
+      "bytes": 317541239,
+      "sha256": "0b9635fdcdb88462f1e69196826e6969c58e8182aa4a01801f6027ef9e395a77"
     },
     {
       "name": "yggdrasil-esp32-xiaomiao.zip",
