@@ -1,0 +1,12 @@
+*.log
+*.env
+*.key
+*.pem
+*.db
+*.sqlite*
+savedb*/
+world/
+*.tmp
+.pio/
+__pycache__/
+dist/

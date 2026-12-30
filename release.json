@@ -1,0 +1,58 @@
+{
+  "version": "v0.1.0-beta.1",
+  "revisions": {
+    "yggdrasil-next": "53a707a7efe941d697184459032924e06c3bb413",
+    "yggdrasil-client-3d": "d7f2b33499546132db9e253bb140e65a506ea124",
+    "yggdrasil-client-cui": "84d80f56137e3d36a7154c16638c1d3cb59c5ac6",
+    "yggdrasil-client-esp": "dc1edb987cec8b2397117d3a6a6e0859ab3216a4"
+  },
+  "docker_image": "yggdrasil-next-server:0.1.0-beta.1",
+  "checks": {
+    "pc_windows": [
+      "party",
+      "duo",
+      "world-1",
+      "world-2",
+      "world-3",
+      "world-4",
+      "world-5",
+      "world-11",
+      "world-90",
+      "world-duo",
+      "world-runes",
+      "entrance",
+      "mouse",
+      "vault"
+    ],
+    "esp32": "PlatformIO, merged firmware, simulator, restart",
+    "cui": "Temporary server, reconnect, Linux PTY",
+    "docker": "Docker & OCI archive, WSL Linux binary, TCP, healthz"
+  },
+  "artifacts": [
+    {
+      "name": "yggdrasil-server-linux-amd64.docker.tar.gz",
+      "bytes": 5735982,
+      "sha256": "587512cd38e45c924dabd93d24013c75967077abe69ab5bbf03c6c19a2397c39"
+    },
+    {
+      "name": "Reliquia-PC-3D-Beta-Windows-x64.zip",
+      "bytes": 308496418,
+      "sha256": "7cb2b7c4f82432dacb49b71ee2c83478dd2bfc5e2ecb6eb9aedd5f255e291ba5"
+    },
+    {
+      "name": "yggdrasil-esp32-xiaomiao.zip",
+      "bytes": 1606110,
+      "sha256": "aeb481796383f12a355a97199e501d56f3a9939400e38873780692fc08beefde"
+    },
+    {
+      "name": "yggdrasil-cui-windows-amd64.zip",
+      "bytes": 1961253,
+      "sha256": "0635d7d66a8321d759f11543386c275db0164261835b82e3cf422f7b552ad5ac"
+    },
+    {
+      "name": "yggdrasil-cui-linux-amd64.zip",
+      "bytes": 2021170,
+      "sha256": "cd13aa9e8019e2da296702d4bbc6c8a40f7513188724d1cc8df57cfe5a776a2f"
+    }
+  ]
+}
