@@ -14,6 +14,22 @@
 
 Android 版目前只有[源码和构建说明](https://github.com/asdawn/yggdrasil-client-android)，本批没有 APK 或 AAB。GitHub 自动生成的 Source code 压缩包只包含本仓库的说明和清单，游戏程序在上表中下载。
 
+## 客户端下载站
+
+[下载 Linux amd64 镜像](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-downloads-linux-amd64.docker.tar.gz) · [镜像 SHA-256](https://github.com/asdawn/yggdrasil-releases/releases/download/v0.1.0-beta.1/yggdrasil-downloads-linux-amd64.docker.tar.gz.sha256) · [构建与测试](download/)
+
+镜像内置本批四份客户端，导入后即可离线提供下载。首页和客户端校验清单分别位于 `/` 与 `/SHA256SUMS`，不开放服务端镜像和存档。客户端文件支持单区间断点续传。
+
+```sh
+sha256sum -c yggdrasil-downloads-linux-amd64.docker.tar.gz.sha256
+docker image load -i yggdrasil-downloads-linux-amd64.docker.tar.gz
+docker run -d --name yggdrasil-downloads --read-only --cap-drop=ALL \
+  --security-opt=no-new-privileges --restart unless-stopped \
+  -p 54322:54322 yggdrasil-downloads:0.1.0-beta.1
+```
+
+打开 `http://服务器地址:54322/`。每个容器的全部下载共享 5 MB/s（5,000,000 字节/秒），最多同时 10 路，每个来源 IP 最多 2 路。超限返回 HTTP 429，可在 3 秒后重试。服务按直接连接的 IP 计数，不信任客户端提交的转发头。反向代理或共享出口下的用户可能共用配额。
+
 ## 开服
 
 以下命令在 Linux x86-64 主机启动本机试玩服。首次运行会在容器内创建**临时 SQLite 世界**，停止后账号和进度会一起清除。

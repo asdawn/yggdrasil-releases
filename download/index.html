@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>遗迹传说 · 客户端下载</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#1b343c,transparent 65%),#0a1217;color:#f2ebd9;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{width:min(800px,92%);margin:7vh auto}header{text-align:center;margin-bottom:34px}small{color:#dfbd80;font:13px Georgia,serif;letter-spacing:5px}h1{font:600 46px/1.4 "Songti SC",SimSun,serif;letter-spacing:.15em;margin:10px 0}header p{color:#b6c9cc;margin:0}section{border-block:1px solid #977b4f;background:#0d1b22bf;padding:0 24px}article{display:flex;gap:1rem;align-items:center;padding:22px 0}article+article{border-top:1px solid #2e4145}h2{margin:0;font-size:19px}article p,footer{font-size:14px;margin:4px 0 0;color:#a6bdc3}a{color:#f1cd8d;text-underline-offset:4px}article a{margin-left:auto;min-width:148px;font-size:15px;padding:10px 12px;text-align:center;border:1px solid #a7895c;background:#342c23;text-decoration:none;border-radius:3px}article:first-child a,article a:hover,article a:focus-visible{background:#eed3a0;color:#112027}a:focus-visible{outline:3px solid #8cecfd;outline-offset:4px}footer{margin-top:22px}footer p{margin:6px 0}@media(max-width:590px){main{margin:30px auto}article{display:block}article a{display:block;margin:14px 0 0}h1{font-size:36px}section{padding:0 16px}}
+</style>
+<main>
+<header><small>YGGDRASIL</small><h1>遗迹传说</h1><p>客户端下载 · {{.Version}}</p></header>
+<section aria-label="按平台选择客户端">
+{{range .Files}}<article><div><h2>{{.Title}}</h2><p>{{.Info}}</p></div><a href="/{{.Name}}" download aria-label="下载 {{.Title}}，{{.Size}}">下载　{{.Size}}</a></article>
+{{end}}</section>
+<footer><p>支持断点续传。每个 IP 最多同时下载 2 个文件，全站最多 10 个下载任务，共享 5 MB/s。</p>
+<p><a href="/SHA256SUMS" download>下载 SHA-256 校验文件</a>　联机请使用同版服务端和独立测试口令。</p></footer>
+</main></html>
