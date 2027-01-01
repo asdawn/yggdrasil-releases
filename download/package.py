@@ -15,6 +15,7 @@ DIST = ROOT / "dist"
 NAME = "yggdrasil-downloads-linux-amd64.docker.tar.gz"
 CLIENTS = (
     "Reliquia-PC-3D-Beta-Windows-x64.zip",
+    "Reliquia-Android-Beta.apk",
     "yggdrasil-esp32-xiaomiao.zip",
     "yggdrasil-cui-windows-amd64.zip",
     "yggdrasil-cui-linux-amd64.zip",

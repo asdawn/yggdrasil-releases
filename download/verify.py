@@ -25,10 +25,10 @@ def extract(root):
         with tarfile.open(fileobj=tar.extractfile(entry["Layers"][0]), mode="r|") as layer:
             for member in layer:
                 assert member.name in ("client-http", "Go-LICENSE", "files", "files/SHA256SUMS") or (
-                    member.name.startswith("files/") and member.name.endswith(".zip"))
+                    member.name.startswith("files/") and (member.name.endswith(".zip") or member.name == "files/Reliquia-Android-Beta.apk"))
                 layer.extract(member, root, filter="data")
     checks = (root / "files/SHA256SUMS").read_text().splitlines()
-    assert len(checks) == 4
+    assert len(checks) == 5
     for row in checks:
         digest, name = row.split("  ")
         with (root / "files" / name).open("rb") as data:
@@ -59,12 +59,13 @@ def verify(root, path):
         for _ in range(100):
             try:
                 html = call("/").decode()
-                assert html.count("download aria-label=") == 4
+                assert html.count("download aria-label=") == 5
                 break
             except OSError:
                 time.sleep(.1)
         else:
             raise RuntimeError("did not start")
+        assert call("/Reliquia-Android-Beta.apk", part="bytes=0-3", status=206) == b"PK\x03\x04"
         assert call("/SHA256SUMS") == (root / "files/SHA256SUMS").read_bytes()
         assert call(path, method="HEAD") == b""
         call("/yggdrasil-server-linux-amd64.docker.tar.gz", status=404)

@@ -160,3 +160,15 @@ func TestClockAndAbort(t *testing.T) {
 		t.Fatal("client cancellation")
 	}
 }
+
+func TestAndroidAPK(t *testing.T) {
+	svc, _ := fixture(t)
+	const path = "/Reliquia-Android-Beta.apk"
+	for _, method := range []string{"HEAD", "GET"} {
+		result := request(svc, method, path, "192.0.2.1:1234", "bytes=0-2")
+		if result.Code != 206 || result.Header().Get("Content-Type") != "application/vnd.android.package-archive" ||
+			!strings.Contains(result.Header().Get("Content-Disposition"), path[1:]) || (method == "GET" && result.Body.String() != "arc") {
+			t.Fatalf("%s APK: %d %v", method, result.Code, result.Header())
+		}
+	}
+}

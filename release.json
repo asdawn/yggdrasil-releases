@@ -1,51 +1,20 @@
 {
-  "version": "v0.1.0-beta.2-town",
-  "revisions": {
-    "yggdrasil-next": "d92a00eb8d488b6bf1297e873b2ebe0ca88c508d",
-    "yggdrasil-client-3d": "c44e0d704c76fa84b19a7438afd8e9accc20bd1d",
-    "yggdrasil-client-cui": "84d80f56137e3d36a7154c16638c1d3cb59c5ac6",
-    "yggdrasil-client-esp": "49c11c0cd14b0a718dbb16ff1d220f21f296e420",
-    "yggdrasil-art": "ce98234e4392a4f23da2b2c20e5dba8776731a95"
-  },
-  "docker_image": "yggdrasil-next-server:0.1.0-beta.2-town",
-  "checks": {
-    "pc_windows": [
-      "duo",
-      "entrance",
-      "mouse",
-      "party",
-      "vault",
-      "world-1",
-      "world-11",
-      "world-2",
-      "world-3",
-      "world-4",
-      "world-5",
-      "world-90",
-      "world-duo",
-      "world-runes"
-    ],
-    "esp32": "PlatformIO, merged firmware, simulator, restart",
-    "cui": "Unchanged verified binaries from Beta 1",
-    "docker": "Docker/OCI layers, Linux amd64 Docker, TCP, healthz, client SHA256SUMS and Range",
-    "lastiara": "R99 costume switch, gear removal, ordinary drops, recovery and reconnect",
-    "town": "Go test suite, three town shops, scroll, hero gear, quick belt, C/V/Z, HUD, reconnect"
-  },
+  "version": "v0.1.0-beta.4-touch",
   "artifacts": [
     {
-      "name": "yggdrasil-server-linux-amd64.docker.tar.gz",
-      "bytes": 5738643,
-      "sha256": "1cfe9623577f7d60ee044efbb5ee5239cb082ddad8c2ef8ca9552f7d9b2e71bc"
-    },
-    {
       "name": "Reliquia-PC-3D-Beta-Windows-x64.zip",
-      "bytes": 317549482,
-      "sha256": "a66506a6d77f1a479338a8c8581b22eecf6b7031fb881b30730b23949a6267f0"
+      "bytes": 321393241,
+      "sha256": "78e8d95f7325077e746a1134164977ada955e3e33ff74718f18e5377228a23dc"
     },
     {
-      "name": "yggdrasil-esp32-xiaomiao.zip",
-      "bytes": 1606231,
-      "sha256": "1fddf60c5698293f9a73269f0eb5570f90d13a4709b3cb2753a53ba5f841310e"
+      "name": "Reliquia-Android-Beta.apk",
+      "bytes": 344131256,
+      "sha256": "4c65f0de702be51934f4c91620c6e84820ae3671f60465bb5b0a08eee7cc7213"
+    },
+    {
+      "name": "yggdrasil-cui-linux-amd64.zip",
+      "bytes": 2021170,
+      "sha256": "cd13aa9e8019e2da296702d4bbc6c8a40f7513188724d1cc8df57cfe5a776a2f"
     },
     {
       "name": "yggdrasil-cui-windows-amd64.zip",
@@ -53,9 +22,39 @@
       "sha256": "0635d7d66a8321d759f11543386c275db0164261835b82e3cf422f7b552ad5ac"
     },
     {
-      "name": "yggdrasil-cui-linux-amd64.zip",
-      "bytes": 2021170,
-      "sha256": "cd13aa9e8019e2da296702d4bbc6c8a40f7513188724d1cc8df57cfe5a776a2f"
+      "name": "yggdrasil-esp32-xiaomiao.zip",
+      "bytes": 1606231,
+      "sha256": "1fddf60c5698293f9a73269f0eb5570f90d13a4709b3cb2753a53ba5f841310e"
+    },
+    {
+      "name": "yggdrasil-server-linux-amd64.docker.tar.gz",
+      "bytes": 5768128,
+      "sha256": "133d407005265beb628566c5a3b2e58a3fe497e2458ee103dd022b11ba41dedb"
+    },
+    {
+      "name": "yggdrasil-downloads-linux-amd64.docker.tar.gz",
+      "bytes": 630806642,
+      "sha256": "1fb4966c05839fca222da55ce6c0e430d48a24603d72dd3d8ee562a5ea2c530d"
+    },
+    {
+      "name": "yggdrasil-downloads-linux-amd64.docker.tar.gz.sha256",
+      "bytes": 112,
+      "sha256": "ef68161afdce0f1fba5352bd9eb2ce58ae8d017eee510a2350bd863151aad23d"
     }
-  ]
+  ],
+  "revisions": {
+    "yggdrasil-next": "e41bad6a64a74d17ccde4ddfcbb36b8693c75c22",
+    "yggdrasil-client-3d": "d32355a2c273f5f810fc09bdc55e9640a5be2ca5",
+    "yggdrasil-client-cui": "84d80f56137e3d36a7154c16638c1d3cb59c5ac6",
+    "yggdrasil-client-esp": "49c11c0cd14b0a718dbb16ff1d220f21f296e420",
+    "yggdrasil-art": "ce98234e4392a4f23da2b2c20e5dba8776731a95",
+    "yggdrasil-client-android": "54d40889c60e76adf51846f1234ffaa674707a61"
+  },
+  "docker_image": "yggdrasil-next-server:0.1.0-beta.4-atlas",
+  "downloads_image": "yggdrasil-downloads:0.1.0-beta.4-touch",
+  "checks": {
+    "android": "Version code 7, ARM64 and x86_64. Signatures v1/v2/v3, alignment, CRC, packaged launch, 9 touch layouts, Redmi K70 terrain.",
+    "server": "Go tests incl gate. Running revision and healthz verified.",
+    "downloads": "Go tests, vet, Linux Docker, checksum list, APK byte range."
+  }
 }

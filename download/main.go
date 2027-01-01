@@ -42,6 +42,7 @@ type item struct {
 
 var clients = []item{
 	{Name: "Reliquia-PC-3D-Beta-Windows-x64.zip", Title: "Windows 3D", Info: "x64 · 解压后打开 Play.exe 单机，或用 Online.cmd 联机"},
+	{Name: "Reliquia-Android-Beta.apk", Title: "Android 安卓版", Info: "ARM64 / x86_64 · 横屏触控，自动适应屏幕安全区域"},
 	{Name: "yggdrasil-esp32-xiaomiao.zip", Title: "ESP32 小喵机", Info: "经典 ESP32 · 烧录前请备份并核对分区"},
 	{Name: "yggdrasil-cui-windows-amd64.zip", Title: "Windows 终端版", Info: "x64 · 在 UTF-8 终端运行 play.cmd"},
 	{Name: "yggdrasil-cui-linux-amd64.zip", Title: "Linux 终端版", Info: "amd64 · 在 UTF-8 终端运行 ./play.sh"},
@@ -158,7 +159,11 @@ func (s *service) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	var content io.ReadSeeker
 	if entry.file != nil {
 		content = io.NewSectionReader(entry.file, 0, entry.n)
-		w.Header().Set("Content-Type", "application/zip")
+		if strings.HasSuffix(entry.Name, ".apk") {
+			w.Header().Set("Content-Type", "application/vnd.android.package-archive")
+		} else {
+			w.Header().Set("Content-Type", "application/zip")
+		}
 		w.Header().Set("Content-Disposition", fmt.Sprintf("attachment; filename=%q", entry.Name))
 	} else {
 		content = bytes.NewReader(entry.data)

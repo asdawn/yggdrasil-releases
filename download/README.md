@@ -1,6 +1,6 @@
 # 下载站构建与测试
 
-在仓库根目录建立 `dist/`，放入与 [release.json](../release.json) 匹配的 Windows 3D、ESP32、Windows 终端和 Linux 终端四个 ZIP。使用 Go 1.24 或更高版本、Python 3.11 或更高版本，从本目录运行以下命令。
+在仓库根目录建立 `dist/`，放入与 [release.json](../release.json) 匹配的 Windows 3D、ESP32、Windows 终端和 Linux 终端四个 ZIP，以及 Android APK。使用 Go 1.24 或更高版本、Python 3.11 或更高版本，从本目录运行以下命令。
 
 ```sh
 go test ./...
