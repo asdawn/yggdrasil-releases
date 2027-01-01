@@ -32,6 +32,16 @@
       "sha256": "133d407005265beb628566c5a3b2e58a3fe497e2458ee103dd022b11ba41dedb"
     },
     {
+      "name": "yggdrasil-server-linux-arm64.docker.tar.gz",
+      "bytes": 5264754,
+      "sha256": "9f2e81640f92d15454562880f4fa1de9abc7d455e1bf18a67736be73f1156f69"
+    },
+    {
+      "name": "yggdrasil-server-linux-arm64.docker.tar.gz.sha256",
+      "bytes": 109,
+      "sha256": "21ba60df8540f577c1451662b16a894725653e4dba44f1471cc74b28d99260f0"
+    },
+    {
       "name": "yggdrasil-downloads-linux-amd64.docker.tar.gz",
       "bytes": 630806642,
       "sha256": "1fb4966c05839fca222da55ce6c0e430d48a24603d72dd3d8ee562a5ea2c530d"
@@ -55,6 +65,8 @@
   "checks": {
     "android": "Version code 7, ARM64 and x86_64. Signatures v1/v2/v3, alignment, CRC, packaged launch, 9 touch layouts, Redmi K70 terrain.",
     "server": "Go tests incl gate. Running revision and healthz verified.",
-    "downloads": "Go tests, vet, Linux Docker, checksum list, APK byte range."
-  }
+    "downloads": "Go tests, vet, Linux Docker, checksum list, APK byte range.",
+    "server_arm64": "Linux arm64/v8.0. OCI and Docker archive hashes checked. Extracted server under QEMU: SQLite init/reopen, clean stop, TCP, healthz and compatible Linux CUI login."
+  },
+  "docker_image_arm64": "yggdrasil-next-server:0.1.0-beta.4-atlas-arm64"
 }
